@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SwxntunFinds</title>
+  <meta name="description" content="Your style. Your finds. Alle Fashion-Finds und Hauls an einem Ort.">
+  <meta name="theme-color" content="#080808">
+  <meta property="og:title" content="SwxntunFinds">
+  <meta property="og:description" content="Your style. Your finds. Alle Fashion-Finds und Hauls an einem Ort.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <nav class="nav" aria-label="Hauptnavigation">
+      <div class="nav-inner">
+        <h2 class="logo">SWXNTUNFINDS</h2>
+        <div class="nav-links">
+          <a class="nav-link" href="#finds">ALL FINDS</a>
+          <p class="nav-tagline">YOUR STYLE. YOUR FINDS.</p>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="hero-section">
+        <button class="hero" id="heroBtn" type="button" aria-haspopup="dialog" aria-label="THE SWXNTUN EDIT / 2027 DISCOVER YOUR STYLE. THE BEST FINDS IN ONE PLACE.">
+          <p class="hero-overline">THE SWXNTUN EDIT / 2027</p>
+          <div class="hero-headline">
+            <h1 class="anton">DISCOVER</h1>
+            <h1 class="anton">YOUR STYLE.</h1>
+          </div>
+          <p class="hero-overline">THE BEST FINDS IN ONE PLACE.</p>
+        </button>
+
+        <p class="overline">EVERYTHING FROM MY VIDEOS; ETC:</p>
+
+        <div class="hauls">
+          <button class="haul" type="button" data-haul="LATEST HAUL" aria-haspopup="dialog">
+            <p class="overline">JUST DROPPED / 08 FINDS</p>
+            <h2 class="anton">LATEST HAUL</h2>
+          </button>
+          <button class="haul" type="button" data-haul="NEXT HAUL" aria-haspopup="dialog">
+            <p class="overline">UP NEXT / 07 FINDS</p>
+            <h2 class="anton">NEXT HAUL</h2>
+          </button>
+        </div>
+      </section>
+
+      <section class="finds" id="finds">
+        <p class="overline">THE COLLECTION</p>
+        <div class="finds-head">
+          <h2 class="anton finds-title">ALL FINDS.</h2>
+          <p class="finds-count">35 FINDS / HANDPICKED</p>
+        </div>
+
+        <div class="search-sort">
+          <label class="search-wrap">
+            <input id="search" type="search" placeholder="Search your next find…" aria-label="Search products" autocomplete="off">
+          </label>
+          <button class="sort-btn" type="button" data-order="asc">PRICE: LOW TO HIGH</button>
+          <button class="sort-btn" type="button" data-order="desc">PRICE: HIGH TO LOW</button>
+        </div>
+
+        <div class="categories" id="categories" role="group" aria-label="Categories"></div>
+
+        <div class="gallery" id="gallery"></div>
+
+        <div class="load-more-wrap" id="loadMoreWrap">
+          <button class="load-more" id="loadMore" type="button">Load More</button>
+        </div>
+      </section>
+
+      <div class="image-band" aria-hidden="true">
+        <img src="assets/nike-socks-square.jpg" alt="" width="474" height="474">
+        <img src="assets/nike-socks-square.jpg" alt="" width="474" height="474">
+      </div>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <h2 class="anton footer-logo">SWXNTUNFINDS © 2027</h2>
+          <p class="footer-tagline">Your style. Your finds.</p>
+          <p class="footer-note">Die verlinkten Angebote stammen von externen Anbietern. Es besteht keine offizielle Markenpartnerschaft und keine Echtheitsgarantie. Preise sind ungefähre Angaben aus der Produktliste; Versand, Gebühren und Preisänderungen sind möglich.</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="overlay-backdrop" data-close></div>
+    <div class="overlay-panel" role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
+      <button class="overlay-close" id="overlayClose" type="button">SCHLIESSEN</button>
+      <h2 class="anton overlay-title" id="overlayTitle"></h2>
+      <div class="overlay-grid" id="overlayGrid"></div>
+      <div class="load-more-wrap overlay-load" id="overlayLoadWrap" hidden>
+        <button class="load-more" id="overlayLoadMore" type="button">Load More</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
