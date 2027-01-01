@@ -484,23 +484,6 @@ img {
   font-size: 10px;
 }
 
-/* ---------- Image band ---------- */
-
-.image-band {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  overflow: hidden;
-}
-
-.image-band img {
-  display: block;
-  width: 474px;
-  max-width: none;
-  height: 474px;
-  object-fit: cover;
-}
-
 /* ---------- Footer ---------- */
 
 .footer {

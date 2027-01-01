@@ -61,7 +61,7 @@ window.SWXNTUN_PRODUCTS = [
   },
   {
     "order": 3,
-    "name": "Under armoury tee´s",
+    "name": "Under armour tee´s",
     "category": "T-Shirts",
     "price": "2,87 €",
     "sort": 2.87,
@@ -574,8 +574,8 @@ window.SWXNTUN_PRODUCTS = [
     "order": 34,
     "name": "Nocta hotstep; glides; etc.",
     "category": "Sneakers & Shoes",
-    "price": "Preis beim Anbieter",
-    "sort": 9999,
+    "price": "20,90 €",
+    "sort": 20.9,
     "url": "https://usfans.com/product/1/1081650617249?ref=swantun",
     "haul": "NEXT HAUL",
     "images": [
