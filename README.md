@@ -10,4 +10,8 @@ Static rebuild of the Swxntun Finds page: a dark, yellow-accented affiliate find
 - `app.js` – filtering, sorting, search, pagination, overlays, copy link and galleries
 - `assets/` – product images
 
-No build step; the site is served as plain files from GitHub Pages.
+No build step; the site is served as plain files from GitHub Pages:
+
+https://y9z7655689-pixel.github.io/Swxntun-Finds/
+
+GitHub Pages publishes the `gh-pages` branch of this repository. After changing files on `main`, bring `gh-pages` up to date with it.
