@@ -33,6 +33,11 @@
   var overlayLoadWrap = document.getElementById("overlayLoadWrap");
   var overlayLoadBtn = document.getElementById("overlayLoadMore");
 
+  var signup = document.getElementById("signup");
+  var signupSheet = document.getElementById("signupSheet");
+  var signupSkip = document.getElementById("signupSkip");
+  var signupCta = document.getElementById("signupCta");
+
   var overlayItems = [];
   var overlayShown = 0;
   var overlayPageSize = PAGE_SIZE;
@@ -297,6 +302,28 @@
     document.body.style.overflow = "";
   }
 
+  /* ---------- Sign-up popup ---------- */
+
+  function openSignup() {
+    signup.hidden = false;
+    document.body.style.overflow = "hidden";
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () {
+        signup.classList.add("show");
+      });
+    });
+    signupSheet.focus();
+  }
+
+  function closeSignup() {
+    if (signup.hidden) return;
+    signup.classList.remove("show");
+    window.setTimeout(function () {
+      signup.hidden = true;
+      if (overlay.hidden) document.body.style.overflow = "";
+    }, 320);
+  }
+
   /* ---------- Events ---------- */
 
   searchInput.value = state.search;
@@ -348,8 +375,23 @@
     if (event.target.hasAttribute("data-close")) closeOverlay();
   });
 
+  signupSkip.addEventListener("click", closeSignup);
+
+  signupCta.addEventListener("click", function () {
+    closeSignup();
+  });
+
+  signup.addEventListener("click", function (event) {
+    if (event.target.hasAttribute("data-signup-close")) closeSignup();
+  });
+
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && !overlay.hidden) closeOverlay();
+    if (event.key !== "Escape") return;
+    if (!signup.hidden) {
+      closeSignup();
+      return;
+    }
+    if (!overlay.hidden) closeOverlay();
   });
 
   /* ---------- Init ---------- */
@@ -357,4 +399,5 @@
   renderCategories();
   renderSort();
   render();
+  openSignup();
 })();

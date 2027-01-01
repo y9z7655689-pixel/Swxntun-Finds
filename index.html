@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -99,6 +99,43 @@
       <div class="load-more-wrap overlay-load" id="overlayLoadWrap" hidden>
         <button class="load-more" id="overlayLoadMore" type="button">Load More</button>
       </div>
+    </div>
+  </div>
+
+  <div class="signup" id="signup" hidden>
+    <div class="signup-backdrop" data-signup-close></div>
+    <div class="signup-sheet" id="signupSheet" role="dialog" aria-modal="true" aria-labelledby="signupTitle" tabindex="-1">
+      <h2 class="signup-title" id="signupTitle">Nur noch ein Schritt.</h2>
+      <p class="signup-text">Registriere dich bei usfans und unterstütze unseren Service.</p>
+      <p class="signup-note">Mit der Nutzung der SwxntunFinds Seite stimmst du unseren Nutzungsbedingungen und Richtlinien zu.</p>
+
+      <div class="coupon">
+        <div class="coupon-strip" aria-hidden="true"><span>COUPONS</span></div>
+        <div class="coupon-main">
+          <div class="coupon-top">
+            <div class="coupon-person">
+              <div class="coupon-avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="coupon-name">Swxntun</div>
+                <div class="coupon-role">Creator</div>
+              </div>
+            </div>
+            <span class="coupon-badge">Geschenk</span>
+          </div>
+          <div class="coupon-body">
+            <div class="coupon-icon" aria-hidden="true">🔥</div>
+            <div>
+              <h3 class="coupon-title">50% Rabatt<br>sichern</h3>
+              <p class="coupon-sub">Spare maximal bei deiner Bestellung.</p>
+            </div>
+          </div>
+          <a class="coupon-btn" id="signupCta" href="https://www.usfans.com/register?ref=swantun" target="_blank" rel="noopener">Jetzt anmelden</a>
+        </div>
+        <span class="notch notch-top" aria-hidden="true"></span>
+        <span class="notch notch-bottom" aria-hidden="true"></span>
+      </div>
+
+      <button class="signup-skip" id="signupSkip" type="button">Überspringen</button>
     </div>
   </div>
 
