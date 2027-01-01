@@ -186,6 +186,9 @@
         var galleryImg = document.createElement("img");
         galleryImg.src = src;
         galleryImg.alt = product.name + " – Bild " + (index + 1);
+        galleryImg.loading = "lazy";
+        galleryImg.decoding = "async";
+        galleryImg.referrerPolicy = "no-referrer";
         dialog.appendChild(galleryImg);
       });
     } else {
