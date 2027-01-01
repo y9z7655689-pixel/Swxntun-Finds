@@ -41,7 +41,6 @@
   var overlayItems = [];
   var overlayShown = 0;
   var overlayPageSize = PAGE_SIZE;
-  var overlayWithThumb = false;
 
   /* ---------- Data helpers ---------- */
 
@@ -72,7 +71,7 @@
 
   /* ---------- Product card ---------- */
 
-  function createCard(product, withThumb) {
+  function createCard(product) {
     var article = document.createElement("article");
     article.className = "pcard";
 
@@ -81,13 +80,15 @@
     media.className = "pcard-media";
     media.setAttribute("aria-label", "Bilder von " + product.name + " öffnen");
 
-    var thumb = withThumb && product.thumb ? product.thumb : null;
+    var thumb = product.thumb || null;
 
     if (thumb) {
       var img = document.createElement("img");
       img.src = thumb;
       img.alt = product.name;
       img.loading = "lazy";
+      img.decoding = "async";
+      img.referrerPolicy = "no-referrer";
       media.appendChild(img);
     } else {
       var placeholder = document.createElement("span");
@@ -179,7 +180,6 @@
     dialog.appendChild(dialogTitle);
 
     var dialogImages = product.images ? product.images.slice() : [];
-    if (withThumb && product.thumb) dialogImages.unshift(product.thumb);
 
     if (dialogImages.length) {
       dialogImages.forEach(function (src, index) {
@@ -258,7 +258,7 @@
     gallery.innerHTML = "";
     var fragment = document.createDocumentFragment();
     list.slice(0, max).forEach(function (product) {
-      fragment.appendChild(createCard(product, false));
+      fragment.appendChild(createCard(product));
     });
     gallery.appendChild(fragment);
 
@@ -278,11 +278,10 @@
 
   /* ---------- Overlay ---------- */
 
-  function openOverlay(title, items, pageSize, withThumb) {
+  function openOverlay(title, items, pageSize) {
     overlayTitle.textContent = title;
     overlayItems = items;
     overlayPageSize = pageSize;
-    overlayWithThumb = Boolean(withThumb);
     overlayShown = Math.min(pageSize, items.length);
     renderOverlay();
     overlay.hidden = false;
@@ -294,7 +293,7 @@
     overlayGrid.innerHTML = "";
     var fragment = document.createDocumentFragment();
     overlayItems.slice(0, overlayShown).forEach(function (product) {
-      fragment.appendChild(createCard(product, overlayWithThumb));
+      fragment.appendChild(createCard(product));
     });
     overlayGrid.appendChild(fragment);
     overlayLoadWrap.hidden = overlayShown >= overlayItems.length;
@@ -354,7 +353,7 @@
 
   heroBtn.addEventListener("click", function () {
     var all = PRODUCTS.slice().sort(bySortAsc);
-    openOverlay("EVERYTHING FROM MY VIDEOS", all, PAGE_SIZE, true);
+    openOverlay("EVERYTHING FROM MY VIDEOS", all, PAGE_SIZE);
   });
 
   haulButtons.forEach(function (btn) {
@@ -363,7 +362,7 @@
       var items = PRODUCTS.filter(function (product) {
         return product.haul === haul;
       }).sort(bySortAsc);
-      openOverlay(haul, items, 5001, false);
+      openOverlay(haul, items, 5001);
     });
   });
 

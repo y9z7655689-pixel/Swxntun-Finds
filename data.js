@@ -37,6 +37,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 0.97,
     "url": "https://usfans.com/product/1/994973591096?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN019cjA721DwHxvGEhV8_!!2219543800280-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2027/01/01/175321/18e5f20c-f201-4b25-982b-cfa581e462e1.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2027/01/01/175321/51be7411-5c82-47cc-b551-40027e60a394.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -53,6 +54,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 1.61,
     "url": "https://usfans.com/product/1/1062471940354?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN013GmoAj1hy43Ry3Kni_!!2222536864345-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/28/160057/0ce2d101-ed05-4061-b0fd-5ea2a39a41f0.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/28/160057/5ff97078-2b74-47a2-81b4-76e242060e62.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -67,6 +69,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 2.87,
     "url": "https://usfans.com/product/1/941014122386?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01HwY2VR1S5opF7Jvby_!!2219983242196-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/30/145025/459cfad0-03e4-452b-9802-13f34332c3fc.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/30/145025/221e19f2-958d-4905-a394-1aa53f0981c1.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -86,6 +89,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 2.88,
     "url": "https://usfans.com/product/1/1059872891265?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01pkywy41WsbYnUU4vh_!!2222530672844-0-cib.jpg_400x400q90.jpg",
     "images": [
       "assets/qc/ferragamo-1.png",
       "assets/qc/ferragamo-2.png",
@@ -101,6 +105,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 3.38,
     "url": "https://usfans.com/product/1/805970237136?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01p83BUf1Q9oxAiokPd_!!2218062521934-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/27/150010/7e950952-f72b-4736-96b9-20f86609bae1.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/27/150010/cb606a30-fe7d-41d9-9c08-0c8b77e6e70f.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -118,6 +123,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 3.38,
     "url": "https://usfans.com/product/1/1016868104899?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01eXnrNmkUmlH1chua_!!2220528160248-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/31/142127/bf818ce7-77d7-4a34-8234-c584d0bf1da5.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/31/142127/142c8232-f701-4dc2-a6d6-4e87c6d2a252.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -135,6 +141,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 3.8,
     "url": "https://usfans.com/product/1/712163761289?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01RoKFkX2EphpeMkaaK_!!2215542698794-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/31/222242/628fcb4c-529a-4fb1-9139-528131bbe5a8.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/31/222242/0598f59b-8877-4fc0-bb49-24cb8b03acb8.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -149,6 +156,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 4.02,
     "url": "https://usfans.com/product/1/933896287874?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01hefnHX1nV6JwdcuVz_!!2207647505094-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://cdn.pikobuy.app/uploads/default/8adb03ba-279b-4533-903d-7970902fd0d8.jpg",
       "https://cdn.pikobuy.app/uploads/default/cca7f824-6e71-4e3f-976c-4d2fb0752d5d.jpg",
@@ -163,6 +171,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 4.79,
     "url": "https://usfans.com/product/1/1067533037276?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN017Illx42Ke9mHrAb1j_!!2218446399581-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/18/163555/184afd42-c9ce-42eb-a7ac-f70e1d8b9558.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/18/163555/6508c0c4-4c23-4d04-b56b-f626814f6947.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -182,6 +191,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 6.42,
     "url": "https://usfans.com/product/1/1052627842613?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01RGjiqd1snUgF50PNg_!!2222116155811-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/22/163340/88904653-d9bd-4319-b530-47a65f5b4f5d.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/22/163340/7110f77a-3a35-4611-b81e-fdc79087b58a.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -198,6 +208,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 6.43,
     "url": "https://usfans.com/product/1/1041558071352?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN0116pHqN1EfdF6gYP8R_!!2219112060379-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/2026/06/11/115519/8d6d6c78-c8aa-4ad3-9fc8-5dfef3525d68.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/2026/06/11/115519/e826467e-19ee-45da-b2a6-51d3163f7898.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -213,6 +224,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 7.98,
     "url": "https://usfans.com/product/3/7721090502?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://si.geilicdn.com/pcitem1981030413-784f00000199f04d72c20a8133cc_1280_1280.jpg?imageView2/1/w/400/h/400",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/24/175336/77ddb0a7-8fe0-465b-a287-e495d55a1d72.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/24/175336/db68a2ab-23cc-4c80-8296-617528c8dab6.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -230,6 +242,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 8.52,
     "url": "https://usfans.com/product/1/1048527361343?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01P9HVGW1bLEla5O5Zv_!!4611686018427385944-0-item_pic.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/11/06/114924/6e170b70-4571-460b-8725-e9cd7fc55faf.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/11/06/114924/06d7c470-94ee-4f4e-acf1-2431d97a0f83.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -252,6 +265,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 8.84,
     "url": "https://usfans.com/product/1/864439228643?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01ScEKgw1FfSb8cupsJ_!!2216891680514-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/23/185452/8ca225fe-14cb-4581-ab38-1b3ef0e8a75f.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/23/185452/8f105160-a4f4-4189-b63c-067cd0f70434.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -270,6 +284,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 10.58,
     "url": "https://usfans.com/product/1/822747417097?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01DW8SmB1mLekhLcXeM_!!2214270124938-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/22/113049/ac4fa909-fc6e-4ef9-b03f-e306483aebf3.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/22/113049/71f271ae-6945-4184-9389-b41655663e7e.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -287,6 +302,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 11.25,
     "url": "https://usfans.com/product/1/1071850909296?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01181DaxbjHmB2R3rs_!!2222833951118-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://cdn.pikobuy.app/uploads/default/18d845e5-f77f-4d2b-87d0-65bebbcbe0ec.jpg",
       "https://cdn.pikobuy.app/uploads/default/1640fdb8-acbf-44fd-a53b-35133ef18265.jpg",
@@ -301,6 +317,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 11.25,
     "url": "https://usfans.com/product/1/919566580956?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN015nbLy81owPqPBrVPr_!!2219375095289-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/2026/10/19/190309/e15df475-6fdc-40ac-ab7b-a096ccc598d3.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/2026/10/19/190309/7a44bf02-267d-41ac-9a7f-ada166205da0.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -317,6 +334,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 12.86,
     "url": "https://usfans.com/product/1/980893321482?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01pIrpiv6V4WD1chua_!!2220869234828-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2027/01/01/150324/a041cf22-086f-4361-8beb-cc5b2c865947.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2027/01/01/150324/6049ef19-355d-4b96-b7e7-326d51c1a378.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -332,6 +350,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 12.86,
     "url": "https://usfans.com/product/1/1056996362113?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01X21AgkGkrVH2vHAO_!!2222427667695-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/19/151024/85d11532-871b-48fd-bb9c-e8f75c21d5f3.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/19/151127/0fbf3bca-46d4-488e-b114-136ce1b4d62b.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -347,6 +366,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 15.59,
     "url": "https://usfans.com/product/1/900383225421?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN011r1mSf1j0dnBmyZGY_!!2211914024486-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/31/200743/c1550350-38cd-4bf2-a5a6-8f02b6802d67.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/31/200743/256ecbd7-5f1c-466a-87ed-5f092969900c.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -362,6 +382,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 16.07,
     "url": "https://usfans.com/product/1/1059097594000?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01o6XOVv24aSo2Tgikf_!!2220824417407-0-cib.jpg_400x400q90.jpg",
     "images": [
       "assets/qc/celine-1.jpg",
       "assets/qc/celine-2.jpg",
@@ -377,6 +398,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 16.88,
     "url": "https://usfans.com/product/1/1082905696409?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01b1zAAtBffvF1bRrY_!!2223017282523-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://cdn.pikobuy.app/uploads/default/7aaa3fbf-cba6-429f-bc25-be780f9a5381.jpg",
       "https://cdn.pikobuy.app/uploads/default/aca543ec-6783-40ca-b2e6-48a145254127.jpg",
@@ -391,6 +413,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 16.88,
     "url": "https://usfans.com/product/1/1033500634401?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN014CBZv51H41YzJIZ96_!!2222144800703-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/31/141818/7ef254f9-e0ea-4b85-b9ce-d02583f96b75.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/31/141818/9969c2c7-f00c-4362-b0c6-e749e4b1d5c7.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -409,6 +432,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 17.36,
     "url": "https://usfans.com/product/1/952936666987?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01WFcMzs26nP9ozrqej_!!2219585777706-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://cdn.pikobuy.app/uploads/default/a0bb528e-d413-43fc-9a53-e7855fa30265.jpg",
       "https://cdn.pikobuy.app/uploads/default/d1a3d594-8f1d-4017-865b-0338a747aab1.jpg",
@@ -426,6 +450,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 19.11,
     "url": "https://usfans.com/product/1/1060006222256?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01VGHQun28A8VaQoQTV_!!2218391767891-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/2026/09/11/103124/0b8669e2-89d5-4266-a5b6-fe49459dd47c.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/2026/09/11/103124/c228ec04-3f04-48f9-be97-963e845f9ed4.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -444,6 +469,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 22.5,
     "url": "https://usfans.com/product/1/1073370669946?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01vzLvzr25ONyYNG93h_!!2222524927516-0-cib.jpg_400x400q90.jpg",
     "images": []
   },
   {
@@ -454,6 +480,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 25.72,
     "url": "https://usfans.com/product/1/1076187569023?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN015xxVCu213zpCZp78Z_!!2218340746930-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://cdn.pikobuy.app/uploads/default/cce41c51-c18b-4d41-b983-9a215db64da7.jpg",
       "https://cdn.pikobuy.app/uploads/default/84c8b88b-da1a-4b7a-a10b-e1efeca377ca.jpg",
@@ -471,6 +498,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 29.9,
     "url": "https://usfans.com/product/1/1076074719056?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01cWXlrlROwAB2aseK_!!2222523440984-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://cdn.pikobuy.app/uploads/default/08e22fe1-ca6b-4040-b134-d36083cde467.jpg",
       "https://cdn.pikobuy.app/uploads/default/b14c5284-0fc2-408b-bf1c-e6bd205fabb1.jpg",
@@ -485,6 +513,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 30.22,
     "url": "https://usfans.com/product/1/1071812864750?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01W6u1zvWyRIL24uCu_!!2222512966626-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/30/194213/48e2c1b4-178e-4d8b-ab60-2a3f8b1b5589.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/30/194213/57725e77-c4d3-4aeb-87cd-8a7db0f15753.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -508,6 +537,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 31.82,
     "url": "https://usfans.com/product/1/1033792707186?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN0164YYxn20Xw8mwMyh3_!!6000000006860-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/18/115619/26c5dc90-0dd1-4db1-bf0a-9d2f3a111fc8.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/18/115619/34343042-0d2d-47fd-b3fa-bb47f11608a1.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -525,6 +555,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 35.36,
     "url": "https://usfans.com/product/1/988266621512?ref=swantun",
     "haul": null,
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01oBnFwy1FGGtQW3YjE_!!6000000000459-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/25/164442/dd67453f-9af4-4c05-b3f7-5068e16492ba.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/25/164442/b39d25ce-7795-489f-9211-d9e052d3fd63.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -539,6 +570,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 44.79,
     "url": "https://usfans.com/product/1/994049719263?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01laJCPs1qg2yMYpXuN_!!2220749525524-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/01/132437/616ab913-c4c3-464c-a214-54def2a5efff.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/01/132437/bef99ddc-8646-4013-8de6-0c6fcf27aaba.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -560,6 +592,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 53.04,
     "url": "https://usfans.com/product/1/1084874797328?ref=swantun",
     "haul": "LATEST HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN01A5w25jX18yB2aslD_!!2220838938939-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/30/145025/b78059e5-1dd4-495b-b158-610a8b78c749.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/30/145025/38a8e7f0-e348-4e04-9900-d65885e3ac3a.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
@@ -578,6 +611,7 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 20.9,
     "url": "https://usfans.com/product/1/1081650617249?ref=swantun",
     "haul": "NEXT HAUL",
+    "thumb": "https://cbu01.alicdn.com/img/ibank/O1CN012noub31r2wmdSim5R_!!2219849815574-0-cib.jpg_400x400q90.jpg",
     "images": [
       "https://media.usfans.com/upload/ori/2026/12/31/220657/87600091-9f47-474b-b9c0-7d1a7c4585a3.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
       "https://media.usfans.com/upload/ori/2026/12/31/220657/ccb9164a-4cb6-4ccd-9b10-a188b24efb4b.jpg?x-oss-process=image/resize,w_900/quality,q_78/format,jpg",
