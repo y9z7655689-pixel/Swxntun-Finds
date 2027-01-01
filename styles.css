@@ -216,6 +216,19 @@ img {
   color: #999999;
 }
 
+.finds-banner {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #111111;
+}
+
+.finds-banner img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
 .search-sort {
   display: flex;
   flex-wrap: wrap;
@@ -862,6 +875,10 @@ img {
     flex-direction: row;
     justify-content: space-between;
     align-items: flex-end;
+  }
+
+  .finds-banner img {
+    height: 300px;
   }
 
   .finds-count {
