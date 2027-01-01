@@ -86,7 +86,12 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 2.88,
     "url": "https://usfans.com/product/1/1059872891265?ref=swantun",
     "haul": null,
-    "images": []
+    "images": [
+      "assets/qc/ferragamo-1.png",
+      "assets/qc/ferragamo-2.png",
+      "assets/qc/ferragamo-3.png",
+      "assets/qc/ferragamo-4.png"
+    ]
   },
   {
     "order": 5,
@@ -357,7 +362,12 @@ window.SWXNTUN_PRODUCTS = [
     "sort": 16.07,
     "url": "https://usfans.com/product/1/1059097594000?ref=swantun",
     "haul": null,
-    "images": []
+    "images": [
+      "assets/qc/celine-1.jpg",
+      "assets/qc/celine-2.jpg",
+      "assets/qc/celine-3.jpg",
+      "assets/qc/celine-4.jpg"
+    ]
   },
   {
     "order": 22,
