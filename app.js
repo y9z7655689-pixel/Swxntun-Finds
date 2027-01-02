@@ -5,12 +5,71 @@
   var CATEGORIES = window.SWXNTUN_CATEGORIES || ["All"];
   var PAGE_SIZE = 12;
 
+  var I18N = {
+    de: {
+      navLabel: "Hauptnavigation",
+      langLabel: "Sprache",
+      currencyLabel: "Währung",
+      close: "SCHLIESSEN",
+      noImages: "Für diesen Find wurden noch keine Bilder hochgeladen.",
+      galleryLabel: " Galerie",
+      dialogOpenPrefix: "Bilder von ",
+      dialogOpenSuffix: " öffnen",
+      disclaimer: "Die verlinkten Angebote stammen von externen Anbietern. Es besteht keine offizielle Markenpartnerschaft und keine Echtheitsgarantie. Preise sind ungefähre Angaben aus der Produktliste; Versand, Gebühren und Preisänderungen sind möglich.",
+      signupTitle: "Nur noch ein Schritt.",
+      signupText: "Registriere dich bei usfans und unterstütze unseren Service.",
+      signupNote: "Mit der Nutzung der SwxntunFinds Seite stimmst du unseren Nutzungsbedingungen und Richtlinien zu.",
+      gift: "Geschenk",
+      couponTitle: "40% Rabatt<br>sichern",
+      couponSub: "Spare maximal bei deiner Bestellung.",
+      signupCta: "Jetzt anmelden",
+      signupSkip: "Überspringen"
+    },
+    en: {
+      navLabel: "Main navigation",
+      langLabel: "Language",
+      currencyLabel: "Currency",
+      close: "CLOSE",
+      noImages: "No images have been uploaded for this find yet.",
+      galleryLabel: " gallery",
+      dialogOpenPrefix: "Open images of ",
+      dialogOpenSuffix: "",
+      disclaimer: "The linked offers come from external providers. There is no official brand partnership and no guarantee of authenticity. Prices are approximate figures from the product list; shipping, fees and price changes are possible.",
+      signupTitle: "Just one more step.",
+      signupText: "Register with usfans and support our service.",
+      signupNote: "By using the SwxntunFinds site you agree to our terms of use and guidelines.",
+      gift: "Gift",
+      couponTitle: "Get 40% off",
+      couponSub: "Save as much as possible on your order.",
+      signupCta: "Sign up now",
+      signupSkip: "Skip"
+    }
+  };
+
+  var CURRENCIES = {
+    EUR: { symbol: "€", rate: 1 },
+    USD: { symbol: "$", rate: 1.08 },
+    CNY: { symbol: "¥", rate: 6.22 },
+    GBP: { symbol: "£", rate: 0.85 }
+  };
+
+  var CNY_PRICES = window.SWXNTUN_CNY || {};
+
   var state = {
     search: "",
     category: "",
     order: "asc",
-    pages: 1
+    pages: 1,
+    lang: "de",
+    currency: "EUR"
   };
+
+  try {
+    var savedLang = window.localStorage.getItem("swxntun-lang");
+    var savedCurrency = window.localStorage.getItem("swxntun-currency");
+    if (savedLang === "de" || savedLang === "en") state.lang = savedLang;
+    if (CURRENCIES[savedCurrency]) state.currency = savedCurrency;
+  } catch (e) {}
 
   var params = new URLSearchParams(window.location.search);
   state.search = params.get("search") || "";
@@ -37,6 +96,9 @@
   var signupSheet = document.getElementById("signupSheet");
   var signupSkip = document.getElementById("signupSkip");
   var signupCta = document.getElementById("signupCta");
+
+  var langSelect = document.getElementById("langSelect");
+  var currencySelect = document.getElementById("currencySelect");
 
   var overlayItems = [];
   var overlayShown = 0;
@@ -69,6 +131,46 @@
     return list;
   }
 
+  /* ---------- Language and currency ---------- */
+
+  function t(key) {
+    return I18N[state.lang][key];
+  }
+
+  function productId(product) {
+    var match = /product\/\d+\/(\d+)/.exec(product.url);
+    return match ? match[1] : "";
+  }
+
+  function formatPrice(product) {
+    var eur = Number(product.sort) || 0;
+    var currency = CURRENCIES[state.currency] || CURRENCIES.EUR;
+    var value = eur * currency.rate;
+    if (state.currency === "CNY") {
+      var cny = CNY_PRICES[productId(product)];
+      if (typeof cny === "number") value = cny;
+    }
+    var fixed = value.toFixed(2);
+    if (state.lang === "de") return fixed.replace(".", ",") + " " + currency.symbol;
+    return currency.symbol + fixed;
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = state.lang;
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].textContent = t(nodes[i].getAttribute("data-i18n"));
+    }
+    var htmlNodes = document.querySelectorAll("[data-i18n-html]");
+    for (var j = 0; j < htmlNodes.length; j++) {
+      htmlNodes[j].innerHTML = t(htmlNodes[j].getAttribute("data-i18n-html"));
+    }
+    var ariaNodes = document.querySelectorAll("[data-i18n-aria]");
+    for (var k = 0; k < ariaNodes.length; k++) {
+      ariaNodes[k].setAttribute("aria-label", t(ariaNodes[k].getAttribute("data-i18n-aria")));
+    }
+  }
+
   /* ---------- Product card ---------- */
 
   function createCard(product) {
@@ -78,7 +180,7 @@
     var media = document.createElement("button");
     media.type = "button";
     media.className = "pcard-media";
-    media.setAttribute("aria-label", "Bilder von " + product.name + " öffnen");
+    media.setAttribute("aria-label", t("dialogOpenPrefix") + product.name + t("dialogOpenSuffix"));
 
     var thumb = product.thumb || null;
 
@@ -113,7 +215,7 @@
 
     var price = document.createElement("p");
     price.className = "pcard-price";
-    price.textContent = product.price;
+    price.textContent = formatPrice(product);
 
     var actions = document.createElement("div");
     actions.className = "pcard-actions";
@@ -163,12 +265,12 @@
 
     var dialog = document.createElement("dialog");
     dialog.className = "pcard-dialog";
-    dialog.setAttribute("aria-label", product.name + " Galerie");
+    dialog.setAttribute("aria-label", product.name + t("galleryLabel"));
 
     var closeBtn = document.createElement("button");
     closeBtn.type = "button";
     closeBtn.className = "pcard-btn";
-    closeBtn.textContent = "SCHLIESSEN";
+    closeBtn.textContent = t("close");
     closeBtn.addEventListener("click", function () {
       dialog.close();
     });
@@ -193,7 +295,7 @@
       });
     } else {
       var empty = document.createElement("p");
-      empty.textContent = "Für diesen Find wurden noch keine Bilder hochgeladen.";
+      empty.textContent = t("noImages");
       dialog.appendChild(empty);
     }
 
@@ -396,8 +498,30 @@
     if (!overlay.hidden) closeOverlay();
   });
 
+  langSelect.value = state.lang;
+  langSelect.addEventListener("change", function () {
+    state.lang = langSelect.value === "en" ? "en" : "de";
+    try {
+      window.localStorage.setItem("swxntun-lang", state.lang);
+    } catch (e) {}
+    applyI18n();
+    render();
+    if (!overlay.hidden) renderOverlay();
+  });
+
+  currencySelect.value = state.currency;
+  currencySelect.addEventListener("change", function () {
+    state.currency = CURRENCIES[currencySelect.value] ? currencySelect.value : "EUR";
+    try {
+      window.localStorage.setItem("swxntun-currency", state.currency);
+    } catch (e) {}
+    render();
+    if (!overlay.hidden) renderOverlay();
+  });
+
   /* ---------- Init ---------- */
 
+  applyI18n();
   renderCategories();
   renderSort();
   render();

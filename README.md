@@ -1,6 +1,6 @@
 # SwxntunFinds
 
-Static rebuild of the Swxntun Finds page: a dark, yellow-accented affiliate find list with 35 handpicked finds, category filters, price sorting, search, haul overlays and per-product image galleries.
+Static rebuild of the Swxntun Finds page: a clean, grey, modern affiliate find list with 35 handpicked finds, category filters, price sorting, search, haul overlays and per-product image galleries.
 
 ## Files
 

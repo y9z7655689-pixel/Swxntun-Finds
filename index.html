@@ -5,23 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SwxntunFinds</title>
   <meta name="description" content="Your style. Your finds. Alle Fashion-Finds und Hauls an einem Ort.">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#ededee">
   <meta property="og:title" content="SwxntunFinds">
   <meta property="og:description" content="Your style. Your finds. Alle Fashion-Finds und Hauls an einem Ort.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="page">
-    <nav class="nav" aria-label="Hauptnavigation">
+    <nav class="nav" aria-label="Hauptnavigation" data-i18n-aria="navLabel">
       <div class="nav-inner">
         <h2 class="logo">SWXNTUNFINDS</h2>
         <div class="nav-links">
           <a class="nav-link" href="#finds">ALL FINDS</a>
           <p class="nav-tagline">YOUR STYLE. YOUR FINDS.</p>
+        </div>
+        <div class="nav-controls">
+          <select class="nav-select" id="langSelect" aria-label="Sprache" data-i18n-aria="langLabel">
+            <option value="de">DE</option>
+            <option value="en">EN</option>
+          </select>
+          <select class="nav-select" id="currencySelect" aria-label="Währung" data-i18n-aria="currencyLabel">
+            <option value="EUR">€</option>
+            <option value="USD">$</option>
+            <option value="CNY">¥</option>
+            <option value="GBP">£</option>
+          </select>
         </div>
       </div>
     </nav>
@@ -31,8 +43,8 @@
         <button class="hero" id="heroBtn" type="button" aria-haspopup="dialog" aria-label="THE SWXNTUN EDIT / 2027 DISCOVER YOUR STYLE. THE BEST FINDS IN ONE PLACE.">
           <p class="hero-overline">THE SWXNTUN EDIT / 2027</p>
           <div class="hero-headline">
-            <h1 class="anton">DISCOVER</h1>
-            <h1 class="anton">YOUR STYLE.</h1>
+            <h1 class="display">DISCOVER</h1>
+            <h1 class="display">YOUR STYLE.</h1>
           </div>
           <p class="hero-overline">THE BEST FINDS IN ONE PLACE.</p>
         </button>
@@ -42,11 +54,11 @@
         <div class="hauls">
           <button class="haul" type="button" data-haul="LATEST HAUL" aria-haspopup="dialog">
             <p class="overline">JUST DROPPED / 08 FINDS</p>
-            <h2 class="anton">LATEST HAUL</h2>
+            <h2 class="display">LATEST HAUL</h2>
           </button>
           <button class="haul" type="button" data-haul="NEXT HAUL" aria-haspopup="dialog">
             <p class="overline">UP NEXT / 07 FINDS</p>
-            <h2 class="anton">NEXT HAUL</h2>
+            <h2 class="display">NEXT HAUL</h2>
           </button>
         </div>
       </section>
@@ -54,7 +66,7 @@
       <section class="finds" id="finds">
         <p class="overline">THE COLLECTION</p>
         <div class="finds-head">
-          <h2 class="anton finds-title">ALL FINDS.</h2>
+          <h2 class="display finds-title">ALL FINDS.</h2>
           <p class="finds-count">35 FINDS / HANDPICKED</p>
         </div>
 
@@ -77,9 +89,9 @@
 
       <footer class="footer">
         <div class="footer-inner">
-          <h2 class="anton footer-logo">SWXNTUNFINDS © 2027</h2>
+          <h2 class="display footer-logo">SWXNTUNFINDS © 2027</h2>
           <p class="footer-tagline">Your style. Your finds.</p>
-          <p class="footer-note">Die verlinkten Angebote stammen von externen Anbietern. Es besteht keine offizielle Markenpartnerschaft und keine Echtheitsgarantie. Preise sind ungefähre Angaben aus der Produktliste; Versand, Gebühren und Preisänderungen sind möglich.</p>
+          <p class="footer-note" data-i18n="disclaimer">Die verlinkten Angebote stammen von externen Anbietern. Es besteht keine offizielle Markenpartnerschaft und keine Echtheitsgarantie. Preise sind ungefähre Angaben aus der Produktliste; Versand, Gebühren und Preisänderungen sind möglich.</p>
         </div>
       </footer>
     </main>
@@ -88,8 +100,8 @@
   <div class="overlay" id="overlay" hidden>
     <div class="overlay-backdrop" data-close></div>
     <div class="overlay-panel" role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
-      <button class="overlay-close" id="overlayClose" type="button">SCHLIESSEN</button>
-      <h2 class="anton overlay-title" id="overlayTitle"></h2>
+      <button class="overlay-close" id="overlayClose" type="button" data-i18n="close">SCHLIESSEN</button>
+      <h2 class="display overlay-title" id="overlayTitle"></h2>
       <div class="overlay-grid" id="overlayGrid"></div>
       <div class="load-more-wrap overlay-load" id="overlayLoadWrap" hidden>
         <button class="load-more" id="overlayLoadMore" type="button">Load More</button>
@@ -100,9 +112,9 @@
   <div class="signup" id="signup" hidden>
     <div class="signup-backdrop" data-signup-close></div>
     <div class="signup-sheet" id="signupSheet" role="dialog" aria-modal="true" aria-labelledby="signupTitle" tabindex="-1">
-      <h2 class="signup-title" id="signupTitle">Nur noch ein Schritt.</h2>
-      <p class="signup-text">Registriere dich bei usfans und unterstütze unseren Service.</p>
-      <p class="signup-note">Mit der Nutzung der SwxntunFinds Seite stimmst du unseren Nutzungsbedingungen und Richtlinien zu.</p>
+      <h2 class="signup-title" id="signupTitle" data-i18n="signupTitle">Nur noch ein Schritt.</h2>
+      <p class="signup-text" data-i18n="signupText">Registriere dich bei usfans und unterstütze unseren Service.</p>
+      <p class="signup-note" data-i18n="signupNote">Mit der Nutzung der SwxntunFinds Seite stimmst du unseren Nutzungsbedingungen und Richtlinien zu.</p>
 
       <div class="coupon">
         <div class="coupon-strip" aria-hidden="true"><span>COUPONS</span></div>
@@ -115,22 +127,22 @@
                 <div class="coupon-role">Creator</div>
               </div>
             </div>
-            <span class="coupon-badge">Geschenk</span>
+            <span class="coupon-badge" data-i18n="gift">Geschenk</span>
           </div>
           <div class="coupon-body">
             <div class="coupon-icon" aria-hidden="true">🔥</div>
             <div>
-              <h3 class="coupon-title">40% Rabatt<br>sichern</h3>
-              <p class="coupon-sub">Spare maximal bei deiner Bestellung.</p>
+              <h3 class="coupon-title" data-i18n-html="couponTitle">40% Rabatt<br>sichern</h3>
+              <p class="coupon-sub" data-i18n="couponSub">Spare maximal bei deiner Bestellung.</p>
             </div>
           </div>
-          <a class="coupon-btn" id="signupCta" href="https://www.usfans.com/register?ref=swantun" target="_blank" rel="noopener">Jetzt anmelden</a>
+          <a class="coupon-btn" id="signupCta" href="https://www.usfans.com/register?ref=swantun" target="_blank" rel="noopener" data-i18n="signupCta">Jetzt anmelden</a>
         </div>
         <span class="notch notch-top" aria-hidden="true"></span>
         <span class="notch notch-bottom" aria-hidden="true"></span>
       </div>
 
-      <button class="signup-skip" id="signupSkip" type="button">Überspringen</button>
+      <button class="signup-skip" id="signupSkip" type="button" data-i18n="signupSkip">Überspringen</button>
     </div>
   </div>
 
